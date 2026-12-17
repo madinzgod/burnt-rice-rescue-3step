@@ -16,8 +16,8 @@ ENTRY = (
     "stir, or char climbs. "
     "2. Spoon the pale top into a clean bowl, sacrificing the bottom "
     "inch untouched. "
-    "3. Lay a bread slice on top, lid five minutes to drink the "
-    "smoke; remove it, fork-fluff grains apart - no water, no mush."
+    "3. Bread slice on top, lid five minutes to drink the smoke; "
+    "remove it, fork-fluff apart - no water, no mush."
 )
 
 
