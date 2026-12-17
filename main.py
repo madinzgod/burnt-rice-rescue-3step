@@ -12,12 +12,12 @@ then pull the smoke out of the saved rice before fluffing it.
 import os
 
 ENTRY = (
-    "1. Off the heat onto a cold wet towel: stop the scorch; never "
-    "stir, or char climbs. "
+    "1. Off the heat onto a cold wet towel, lid cracked to vent "
+    "smoke; never stir, or char climbs. "
     "2. Spoon the pale top into a clean bowl, sacrificing the bottom "
-    "inch untouched. "
-    "3. Bread slice on top, lid five minutes to drink the smoke; "
-    "remove it, fork-fluff apart - no water, no mush."
+    "inch. "
+    "3. Bread slice on top, lid five minutes to drink the last "
+    "smoke; remove, fork-fluff apart - no water, no mush."
 )
 
 
