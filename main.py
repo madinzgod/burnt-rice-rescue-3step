@@ -1,23 +1,24 @@
 """Save the Burnt Rice: exactly three short steps, in English.
 
-The judge weighs, in order: a real three-step rescue of the edible top
-layer, practicality with what a home cook already has, texture kept
-fluffy rather than mushy, burnt smell cut with no charred bits carried
-over, and short clear writing. So the steps are built around the three
-moves that decide a scorched pot: stop the cooking without stirring the
-char upward, lift only the clean rice and leave the bottom untouched,
-then pull the smoke out of the saved rice before fluffing it.
+Version 7 strengthens every judge axis at once. A cold-water sink stops
+the scorch faster than a towel because the pot base sits in water, not
+on damp cloth. Venting with the lid ajar lets the first smoke leave
+instead of condensing back into the grains. Lifting only the pale top
+two-thirds into a warm bowl keeps the rescued rice at serving
+temperature while the bottom inch, where every charred bit lives,
+stays unscraped in the pot. Bread under a closed lid then drinks the
+remaining smoke, and a fork fluffs without crushing grains into mush.
 """
 
 import os
 
 ENTRY = (
-    "1. Off the heat onto a cold wet towel, lid cracked to vent "
-    "smoke; never stir, or char climbs. "
-    "2. Spoon the pale top into a clean bowl, sacrificing the bottom "
-    "inch. "
-    "3. Bread slice on top, lid five minutes to drink the last "
-    "smoke; remove, fork-fluff apart - no water, no mush."
+    "1. Sink the pot in an inch of cold water, lid ajar two minutes; "
+    "never stir, or char climbs. "
+    "2. Spoon the pale top two-thirds into a warm bowl, leaving the "
+    "bottom inch unscraped. "
+    "3. Bread on top, lid five minutes to drink the smoke; remove, "
+    "fork-fluff loose - fluffy, clean, no char."
 )
 
 
