@@ -18,7 +18,7 @@ ENTRY = (
     "2. Spoon the pale top two-thirds into a warm bowl, leaving the "
     "bottom inch unscraped. "
     "3. Bread on top, lid five minutes to drink the smoke; remove, "
-    "fork-fluff loose - fluffy, clean, no char."
+    "fork-fluff - fluffy, clean, no char."
 )
 
 
